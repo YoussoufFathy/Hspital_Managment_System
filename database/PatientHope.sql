@@ -56,4 +56,4 @@ INSERT INTO Patient (F_Name, L_Name, Age, Address, Phone, N_Id, RecordId, Room_I
 VALUES ('Hany', 'Reda', 42, '21 Aswan Lane', '01001234568', 9, 19, 19);
 
 INSERT INTO Patient (F_Name, L_Name, Age, Address, Phone, N_Id, RecordId, Room_Id) 
-VALUES ('Rania', 'Khaled', 36, '65 Sharm El-Sheikh Street', '01003456790', 10, 19, 20);
+VALUES ('Rania', 'Khaled', 36, '65 Sharm El-Sheikh Street', '01003456790', 10, 20, 20);

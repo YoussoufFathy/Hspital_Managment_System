@@ -30,10 +30,6 @@ builder.Services.AddScoped<IAppointment, AppointmentRepo>();
 builder.Services.AddScoped<IMedicalRecord, MedicalRecordRepo>();
 builder.Services.AddIdentity<ApplicationUser, IdentityRole<int>>(Options =>
 {
-    Options.Password.RequireDigit = false;
-    Options.Password.RequireLowercase = false;
-    Options.Password.RequireUppercase = false;
-    Options.Password.RequireNonAlphanumeric = false;
     Options.User.RequireUniqueEmail = false; // Set to true if email uniqueness is required
     Options.User.AllowedUserNameCharacters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._@+"; // Add or remove characters as needed
 
